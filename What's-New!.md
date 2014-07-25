@@ -1,3 +1,9 @@
+**Version 0.4**
+- Created preprocessing plugin with features like removing special characters, converting to lowercase, removing stopwords and stemming.
+- Stemming now has a language option. It is set to Auto Detect by default and will detect the language of each input file individually and choose the appropriate stemmer algorithm. The user can also manually select the language of the files.
+- Fixed the console log. Now all the plugins can update the context and the console log will pick up the changes and display to the user.
+- Fixed return code bug: return code gets overwritten and hence the last error message keeps getting displayed. Fixed
+
 **Version 0.3**
 
 Added a Welcome Page, which informs the user about the latest version and the changes.<br/>
