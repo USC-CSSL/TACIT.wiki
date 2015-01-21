@@ -19,4 +19,4 @@ Once you complete these steps, you will find a lot of errors in the package expl
 4. In the Find box, type in Tycho Configurator. Check the Tycho Configurator in the results and click the confirm or finish button.
 5. Say OK to the warning (this is because tycho is from a third party). You will need to restart the eclipse once the plugin is successfully installed
 
-Now, the errors would have been fixed. You have the latest code now. **Always pull the latest changes from the code repository by right clicking on the main application project and selecting "Team" > "Pull". Merge the latest changes in case of conflicts. Then, commit your code after making sure everything works properly.**
+Now, the errors would have been fixed. You have the latest code now. **Before working on the project, always pull the latest changes from the code repository by right clicking on the main application project and selecting "Team" > "Pull". Merge the latest changes in case of conflicts. Then, commit your code after making sure everything works properly.**
