@@ -25,4 +25,4 @@ The visibility of the part should not be set and it should be made visible using
 
 ## Adding your plugin to the application
 
-There are two ways to add your plugin to the main application. You can add it to the main application's dependencies. This is a very easy way to include the plugin in the application while testing. The drawback is that other users will not be able to access your plugin. For sharing the plugin with the community, you have to export the plugin and install it in the application using the **Plugins > Add Plugin** menu option.
+There are two ways to add your plugin to the main application. You can add it to the main application's dependencies. This is a very easy way to include the plugin in the application while testing. The drawback is that other users will not be able to use your plugin. For sharing the plugin with the community, you have to export the plugin and install it in the application using the **Plugins > Add Plugin** menu option.
