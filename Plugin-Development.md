@@ -1,3 +1,11 @@
+##Structure
+
+The plugins are developed using E4 Eclipse RCP platform. The source code is contained in three or four packages based on the functionalities within the **src** directory. An example of the structure is given below.
+
+* edu.usc.cssl.nlputils.plugins.weightedCount.handlers - contains menu item handler
+* edu.usc.cssl.nlputils.plugins.weightedCount.parts - contains the GUI code
+* edu.usc.cssl.nlputils.plugins.weightedCount.process - contains the core algorithm
+
 ##Menu Contribution
 
 If your plugin has to create a new menu in the main menu bar, a child menu should be created under *menu:org.eclipse.ui.main.menu*. For example, *edu.usc.cssl.nlputils.application.menu.wordcount*
