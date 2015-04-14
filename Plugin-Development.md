@@ -6,6 +6,8 @@ The plugins are developed using E4 Eclipse RCP platform. The source code is cont
 * edu.usc.cssl.nlputils.plugins.weightedCount.parts - contains the GUI code
 * edu.usc.cssl.nlputils.plugins.weightedCount.process - contains the core algorithm
 
+The contributions of the plugin to the main application should be configured in the ***e4xmi*** file.
+
 ##Menu Contribution
 
 If your plugin has to create a new menu in the main menu bar, a child menu should be created under *menu:org.eclipse.ui.main.menu*. For example, *edu.usc.cssl.nlputils.application.menu.wordcount*
