@@ -1,8 +1,8 @@
 ##Menu Contribution
 
-If the plugin has to create a new menu in the main menu bar, a child menu should be created under *menu:org.eclipse.ui.main.menu*. For example, *edu.usc.cssl.nlputils.application.menu.wordcount*
+If your plugin has to create a new menu in the main menu bar, a child menu should be created under *menu:org.eclipse.ui.main.menu*. For example, *edu.usc.cssl.nlputils.application.menu.wordcount*
 
-If the plugin has to create a handled menu item under one of the available menus, add a handled menu item in the e4xmi file and contribute it to one of the menus. A list of the current menus are given below.
+If your plugin has to create a handled menu item under one of the available menus, add a handled menu item in the e4xmi file and contribute it to one of the menus. A list of the current menus are given below.
 
 **Crawl** - edu.usc.cssl.nlputils.application.menu.crawlers
 
@@ -19,3 +19,6 @@ If the plugin has to create a handled menu item under one of the available menus
 **Plugins** - edu.usc.cssl.nlputils.application.menu.plugins
 
 ## Part Contribution
+
+The GUI of your plugin should be implemented as a part and it should be added to the part stack of the main application having the ID *org.eclipse.e4.ide.partstack*
+The visibility of the part should not be set and it should be made visible using the handler of the menu item.
