@@ -30,12 +30,12 @@ If your plugin has to create a handled menu item under one of the available menu
 
 ## Part Contribution
 
-The GUI of your plugin should be implemented as a part and it should be added to the part stack of the main application having the ID *org.eclipse.e4.ide.partstack* .
+The GUI of your plugin should be implemented as a part and it should be added to the part stack of the main application having the ID **org.eclipse.e4.ide.partstack** .
 The visibility of the part should not be set and it should be made visible using the handler of the menu item.
 
 ## Printing output on the console
 
-Import the package **edu.usc.cssl.nlputils.utilities** and call the function *Log.append(context, message)* to print the message on the console. The context object can be obtained through dependency injection.
+Import the package **edu.usc.cssl.nlputils.utilities** and call the function **Log.append(context, message)** to print the message on the console. The context object can be obtained through dependency injection.
 
 ## Global Preprocessing Options
 
