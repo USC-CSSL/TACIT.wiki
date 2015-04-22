@@ -62,3 +62,8 @@ Depending on the input, getAll searches the website for All Senators/All Republi
 #####`void terminate()`
 **Description**  
 Sets the boolean flag terminate to True, which will terminate the crawling in a graceful manner.
+
+
+#####`void appendLog(String message)`
+**Description**  
+Appends the log to the console in the part **org.eclipse.e4.ide.partstackdisplay** of the main application. Internally calls the append function of the imported class **edu.usc.cssl.nlputils.utilities.Log**
