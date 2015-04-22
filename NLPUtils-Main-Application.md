@@ -18,6 +18,6 @@ Github : https://github.com/USC-CSSL/USC-NLPUtils/
 
 ## Contact
 
-Prof. Morteza Dehghani : mdehghan@usc.edu
-Aswin Rajkumar : aswinraj@usc.edu
+Prof. Morteza Dehghani : mdehghan@usc.edu  
+Aswin Rajkumar : aswinraj@usc.edu  
 Vijayan Balasubramanian : vijayanb@usc.edu
