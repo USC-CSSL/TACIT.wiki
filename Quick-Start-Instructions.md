@@ -1,4 +1,4 @@
-Create an account in github.com and request Prof Morteza for access to USC-PIL group. Then follow the below steps to get the NLPUtils source code.
+Follow the below steps to get the TACIT source code.
 
 1. Download Eclipse for RCP and RAP Developers from www.eclipse.org/downloads/
 2. Start Eclipse. 
