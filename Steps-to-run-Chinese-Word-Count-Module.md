@@ -2,6 +2,8 @@
    https://nlp.stanford.edu/software/stanford-segmenter-2017-06-09.zip
 
 2. Unzip it and find the file "ctb.gz" in the data folder "/stanford-segmenter-2017-06-09/data".
+
+
    ![Folder](https://github.com/USC-CSSL/TACIT/blob/tacit-master/data.png)
    
 3. Upload the input.txt file and dictionary file with UTF-8 encoding in the TACIT word count module.
