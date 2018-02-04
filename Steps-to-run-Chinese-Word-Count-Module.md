@@ -17,6 +17,7 @@
 
 
     ![Select](https://github.com/USC-CSSL/TACIT/blob/tacit-master/select.png)
-5. You can now check the output files.
+
+5. You can now check the output files after TACIT word count finishes.
 
 
