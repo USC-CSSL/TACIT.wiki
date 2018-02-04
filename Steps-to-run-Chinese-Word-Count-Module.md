@@ -7,7 +7,7 @@
    Tip : (Windows)Open the file in Notepad. Click 'Save As...'. In the 'Encoding:' combo box you will see the current file 
          format. If its is not UTF-8, save as UTF-8.
           (Mac) Use TextEditor for the input.
-    ![Folder](file:///Users/CSSLadmin/Desktop/myfiles/wordCountModule1.png)
+
 4. When the wordcount runs for the first time with chinese text it will prompt for the chinese dictionary.
    Add that file from step 2 to tacit the first time, it will not be required again.
 
