@@ -13,6 +13,10 @@
    Add that file from step 2 to tacit the first time, it will not be required again.
    ![Word Count View](https://github.com/USC-CSSL/TACIT/blob/tacit-master/wordCountModule1.png)
 
+   ![option](https://github.com/USC-CSSL/TACIT/blob/tacit-master/option.png)
+
+
+    ![Select](https://github.com/USC-CSSL/TACIT/blob/tacit-master/select.png)
 5. You can now check the output files.
 
 
