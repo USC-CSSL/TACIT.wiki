@@ -11,4 +11,6 @@
 4. When the wordcount runs for the first time with chinese text it will prompt for the chinese dictionary.
    Add that file from step 2 to tacit the first time, it will not be required again.
 
+5. You can now check the output files.
+
 
